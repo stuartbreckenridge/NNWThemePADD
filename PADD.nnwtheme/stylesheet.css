@@ -2944,7 +2944,7 @@ footer:has(.footer-frame) {
 }
 
 .headtrim {
-	height: 10px;
+	/* height: 10px; */
 	width: 100%;
 	background-color: black;
 	position: fixed;
