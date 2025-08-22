@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Name</key>
+	<string>PADD</string>
+	<key>ThemeIdentifier</key>
+	<string>net.stuartbreckenridge.padd</string>
+	<key>CreatorHomePage</key>
+	<string>https://stuartbreckenridge.net</string>
+	<key>CreatorName</key>
+	<string>Stuart Breckenridge</string>
+	<key>Version</key>
+	<integer>1</integer>
+	<key>EULA</key>
+	<string>https://www.thelcars.com/license/</string>
+	<key>RequiresJavascipt</key>
+	<true/>
+</dict>
+</plist>
